@@ -11,7 +11,7 @@ table = dynamodb.Table('expenses')
 # SNS connection
 sns = boto3.client('sns', region_name='us-east-1')
 
-SNS_TOPIC_ARN = "arn:aws:sns:ap-south-1:495680546572:basicproject"
+SNS_TOPIC_ARN = "arn:aws:sns:ap-southeast-2:495680546572:BudgetAlerts"
 
 BUDGET_LIMIT = 1000
 
